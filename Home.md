@@ -1,6 +1,7 @@
 Welcome to the BMSC-app (constraint estimation) wiki!
 
-You can access the App via https://isomemoapp.com/app/bmsc-beta
- 
-Please choose your topic from the sidebar on the right
+To access the Application you have two options:
+
+1. You can access the Web App via https://isomemoapp.com/app/bmsc-beta [this may be slow]
+2. Install the app locally - [Instructions](https://github.com/Pandora-IsoMemo/bmsc-app/wiki/Getting-started)
 
