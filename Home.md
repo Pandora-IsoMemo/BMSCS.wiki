@@ -1,4 +1,4 @@
-Welcome to the BMSC-app (constraint estimation) wiki!
+Welcome to the BMSC-app (constraint-estimation-app) wiki!
 
 To access the Application you have two options:
 
