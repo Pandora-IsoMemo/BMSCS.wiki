@@ -26,7 +26,7 @@ Run this code in a local terminal
 ### 2. b) Copy paste the text below into the terminal and press Enter:
 
 ```
-docker pull ghcr.io/pandora-isomemo/bmsc-app:main
+docker pull ghcr.io/pandora-isomemo/bmscs:main
 ```
 
 ## 3. Run the application in Docker 
@@ -34,7 +34,7 @@ docker pull ghcr.io/pandora-isomemo/bmsc-app:main
 Steps 1 and 2 install the app. To run the app at any time after the installation open a terminal (as described in point 2) copy paste the text below into the terminal and press Enter. Wait for a notification that the app is in “listening” mode.
 
 ```
-docker run -p 3838:3838 ghcr.io/pandora-isomemo/bmsc-app:main
+docker run -p 3838:3838 ghcr.io/pandora-isomemo/bmscs:main
 ```
 
 If the app is shutdown on Docker or if the terminal is closed the app will no longer work in your web browser (see point 4).
@@ -73,7 +73,7 @@ options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.
 Load and Install R Package
 
 ```r
-install.packages("BMSCApp")
+install.packages("BMSCS")
 ```
 
 ## Start the app
@@ -81,11 +81,11 @@ install.packages("BMSCApp")
 Load and attach package
 
 ```r
-library(BMSCApp)
+library(BMSCS)
 ```
 
 Run the app
 
 ```r
-BMSCApp::startApplication()
+BMSCS::startApplication()
 ```
